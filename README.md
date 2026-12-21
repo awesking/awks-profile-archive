@@ -4,4 +4,6 @@
 
 # **awks pfp archive ★!**
 
+[.banners!/][.banners] ★ [.pfps!/](.pfps) ★ [.wallpapers!/](.wallpapers)
+
 </div>
